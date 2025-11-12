@@ -1,0 +1,21 @@
+{
+  "name": "grid-attack",
+  "version": "1.0.0",
+  "description": "A Plants vs. Zombies-style tower defense game",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "dev": "echo Please run 'npm run start:backend' in one terminal and 'npm run start:frontend' in another terminal"
+  },
+  "keywords": [
+    "game",
+    "tower-defense",
+    "plants-vs-zombies",
+    "react",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT"
+}
